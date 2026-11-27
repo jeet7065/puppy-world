@@ -21,8 +21,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
     <!-- Custom Brand Stylesheet -->
-    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
-
+    <link rel="stylesheet" href="{{ secure_asset('assets/css/style.css') }}">
     <!-- Local Business Structured Data -->
     <script type="application/ld+json">
     {
@@ -54,6 +53,6 @@
     <!-- GSAP & ScrollTrigger -->
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-    <script src="{{ asset('assets/js/main.js') }}" defer></script>
-</body>
+<script src="{{ secure_asset('assets/js/main.js') }}"></script>
+    </body>
 </html>
